@@ -828,7 +828,7 @@
     function reframe() {
       touch(true);
       let R, tgt;
-      if (rig && rig.visible) { const { W, D, H } = rig.userData; R = 0.5 * Math.hypot(W, D, H) * 1.08; tgt = new T.Vector3(0, H * 0.42, 0); }
+      if (rig && rig.visible) { const { W, D } = rig.userData, H = Math.max(rig.userData.H, obj.userData.height * 1.06); /* keep a too-tall model in view */ R = 0.5 * Math.hypot(W, D, H) * 1.08; tgt = new T.Vector3(0, H * 0.42, 0); }
       else { R = Math.max(obj.userData.radius, 0.9) * 1.02; tgt = new T.Vector3(0, obj.userData.height * 0.45, 0); }
       // narrow (phone) viewers: fit the width as well as the height
       const dist = R / Math.sin(Math.atan(Math.tan(camera.fov * PI / 360) * Math.min(1, camera.aspect * 1.08)));
