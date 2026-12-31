@@ -11,8 +11,8 @@ Search **Printables, MakerWorld, Thingiverse, GrabCAD, Thangs, Cults3D, MyMiniFa
 **[Open CADalogue →](https://cadalogue.co.uk/)**
 
 [![Live site](https://img.shields.io/badge/live-open%20the%20site-ff3d7f?style=for-the-badge)](https://cadalogue.co.uk/)
-[![GitHub stars](https://img.shields.io/github/stars/dan-nehushtan/cadalogue-site?style=for-the-badge&color=ffb703&label=stars)](https://github.com/dan-nehushtan/cadalogue-site/stargazers)
-[![Discussions](https://img.shields.io/github/discussions/dan-nehushtan/cadalogue-site?style=for-the-badge&color=7b61ff)](https://github.com/dan-nehushtan/cadalogue-site/discussions)
+[![GitHub stars](https://img.shields.io/github/stars/dan-nehushtan/CADalogue?style=for-the-badge&color=ffb703&label=stars)](https://github.com/dan-nehushtan/CADalogue/stargazers)
+[![Discussions](https://img.shields.io/github/discussions/dan-nehushtan/CADalogue?style=for-the-badge&color=7b61ff)](https://github.com/dan-nehushtan/CADalogue/discussions)
 
 <img src="assets/og.png" alt="CADalogue: every CAD model, one search" width="820">
 
@@ -40,16 +40,16 @@ CADalogue is the front door to all of them.
 
 ## ⭐ Like it?
 
-If CADalogue saved you a few tabs, **[star this repo](https://github.com/dan-nehushtan/cadalogue-site)**. It helps other makers find it.
+If CADalogue saved you a few tabs, **[star this repo](https://github.com/dan-nehushtan/CADalogue)**. It helps other makers find it.
 
 ## Get in touch
 
 | | |
 | --- | --- |
-| 💬 Ideas, questions, feedback | [Start a discussion](https://github.com/dan-nehushtan/cadalogue-site/discussions) |
-| 📚 A library we should add | [Suggest a library](https://github.com/dan-nehushtan/cadalogue-site/issues/new?template=suggest-library.yml) |
-| 🎨 Creators: add, fix or remove a listing | [Creator request](https://github.com/dan-nehushtan/cadalogue-site/issues/new?template=creator-request.yml) |
-| 🐛 Something's broken | [Report a bug](https://github.com/dan-nehushtan/cadalogue-site/issues/new?template=bug.yml) |
+| 💬 Ideas, questions, feedback | [Start a discussion](https://github.com/dan-nehushtan/CADalogue/discussions) |
+| 📚 A library we should add | [Suggest a library](https://github.com/dan-nehushtan/CADalogue/issues/new?template=suggest-library.yml) |
+| 🎨 Creators: add, fix or remove a listing | [Creator request](https://github.com/dan-nehushtan/CADalogue/issues/new?template=creator-request.yml) |
+| 🐛 Something's broken | [Report a bug](https://github.com/dan-nehushtan/CADalogue/issues/new?template=bug.yml) |
 
 ## Roadmap
 

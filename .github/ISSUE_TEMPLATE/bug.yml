@@ -5,7 +5,7 @@ labels: ["bug"]
 body:
   - type: input
     id: page
-    attributes: { label: Page link, placeholder: "https://dan-nehushtan.github.io/cadalogue-site/..." }
+    attributes: { label: Page link, placeholder: "https://cadalogue.co.uk/..." }
   - type: textarea
     id: what
     attributes:
